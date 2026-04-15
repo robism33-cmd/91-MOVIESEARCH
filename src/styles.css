@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #0b1d3a;
+}
+
+/* BACKGROUND */
+.app-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #021b42 0%, #0d4c8f 100%);
+}
+
+/* SEARCH BOX */
+.search-box {
+  background: white;
+  border-radius: 50px;
+  overflow: hidden;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+}
+
+/* RESULTS CONTAINER */
+.results-box {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(6px);
+  border-radius: 20px;
+}
+
+/* MOVIE CARD */
+.movie-card {
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.movie-card img {
+  transition: transform 0.3s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.movie-card:hover img {
+  transform: scale(1.05);
+}
+
+/* MODAL */
+.modal-backdrop-custom {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-panel {
+  background: #111;
+  color: white;
+  border-radius: 20px;
+  max-width: 1000px;
+  width: 100%;
+  animation: fadeIn 0.3s ease;
+}
+
+/* BUTTON */
+.btn-warning {
+  background: #ffcc00;
+  border: none;
+}
+
+.btn-warning:hover {
+  background: #e6b800;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
